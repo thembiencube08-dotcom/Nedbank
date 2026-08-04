@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#e6f3ef" />
+      <stop offset="100%" stop-color="#cfe9e0" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)" />
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#0b3b2a">
+    <text x="50%" y="45%" font-size="48" font-weight="700">Hero image placeholder</text>
+    <text x="50%" y="55%" font-size="22">Replace this file with your real image: public/images/hero.jpg</text>
+  </g>
+</svg>
